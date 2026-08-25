@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+
+# Downloaded dlib models (large binaries, fetched automatically on first run)
+shape_predictor_68_face_landmarks.dat
+dlib_face_recognition_resnet_model_v1.dat
+*.dat.bz2
+
+# Runtime-generated data — captured photos and the local face database
+target.jpg
+scan_attempt.jpg
+enroll_*.jpg
+known_faces.json
