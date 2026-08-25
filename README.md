@@ -95,9 +95,9 @@ Returns `(is_match: bool, distance: float)` — the Euclidean distance between t
 - REST API wrapper for remote unlock requests
 - GUI camera picker instead of terminal menu
 
-## License
+## Author
 
-MIT — see [LICENSE](LICENSE).
+Built by **[Ashwani Tiwari](https://ashwanitiwari.com/)**.
 
 ## Contributing
 
